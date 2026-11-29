@@ -1,8 +1,18 @@
 # Antigravity Office Viewer Pro
 
+**简体中文** · [English](README.en.md)
+
 在 **Google Antigravity 2.x** 桌面端右侧预览区直接**预览 + 编辑** Word（`.docx`）、Excel（`.xlsx` / `.csv`）与 PowerPoint（`.pptx`）文档的增强工具。
 
 > **免 DLL 注入版**：无需复制 `winmm.dll`，不修改 `Antigravity.exe`，仅通过本地 CDP 调试端口与 `127.0.0.1` 随机 Token 鉴权服务挂载，零杀毒误报。
+
+---
+
+## 效果预览
+
+| Word · `.docx` | Excel · `.xlsx` | PowerPoint · `.pptx` |
+| :---: | :---: | :---: |
+| [![Word 预览](screenshots/word_preview.png)](screenshots/word_preview.png) | [![Excel 预览](screenshots/excel_preview.png)](screenshots/excel_preview.png) | [![PPT 预览](screenshots/ppt_preview.png)](screenshots/ppt_preview.png) |
 
 ---
 
