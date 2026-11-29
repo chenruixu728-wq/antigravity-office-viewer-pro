@@ -1,0 +1,26 @@
+{
+  "name": "antigravity-office-viewer-pro",
+  "version": "1.1.0",
+  "description": "DLL-free Office (Word, Excel, PowerPoint) inline preview & editor for Google Antigravity with auto-fit width, Ctrl+Wheel centerline zoom, live reload, and one-click Explorer reveal.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "daemon": "node index.js --daemon",
+    "status": "node index.js --status",
+    "stop": "node index.js --stop"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "office-viewer",
+    "docx",
+    "xlsx",
+    "pptx",
+    "preview",
+    "editor"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
